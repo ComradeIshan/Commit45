@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **3** | 0 | 3 | 0 | `2027-01-02` |
+| **4** | 0 | 4 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (3)
+### DSA (4)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [GO](./DSA/General/kadane's-algorithm/solution.go) | ⚪ Unspecified | `General` | `2027-01-02` |
 | 0002 | [Majority Element-I](./DSA/General/majority-element-i) | [GO](./DSA/General/majority-element-i/solution.go) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0003 | [Majority Element-II](./DSA/General/majority-element-ii) | [GO](./DSA/General/majority-element-ii/solution.go) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0004 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [GO](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.go) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
 
 ---
 
