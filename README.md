@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **4** | 0 | 4 | 0 | `2027-01-02` |
+| **5** | 0 | 5 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (4)
+### DSA (5)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -20,6 +20,7 @@
 | 0002 | [Majority Element-I](./DSA/General/majority-element-i) | [GO](./DSA/General/majority-element-i/solution.go) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0003 | [Majority Element-II](./DSA/General/majority-element-ii) | [GO](./DSA/General/majority-element-ii/solution.go) | ⚪ Unspecified | `General` | `2027-01-02` |
 | 0004 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [GO](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.go) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
+| 0005 | [Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [GO](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.go) | ⚪ Unspecified | `Arrays` | `2027-01-02` |
 
 ---
 
